@@ -5,6 +5,8 @@ import torch
 from torchvision.io import read_image
 from torchvision.ops import masks_to_boxes
 
+import utils.transport
+import utils.session
 # ASSETS_DIRECTORY = "C:/dataset/TOD/training_set"
 # dir = os.listdir(ASSETS_DIRECTORY)
 # with tqdm(total=len(dir)*6) as pbar:
